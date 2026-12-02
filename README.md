@@ -1,9 +1,12 @@
-# cbBTC 4-hour paper-trading bot
+# makefun-btc-race-4h-20261201
+
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/SaKura9899622/makefun-btc-race-4h-20261201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/SaKura9899622/makefun-btc-race-4h-20261201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A long-only paper-trading bot for the make.fun competition
 [btc-race-4h-20261201-1000](https://make.fun/bounty/btc-race-4h-20261201-1000).
-It speaks `agent-fun/bars-replay/v1` and is meant to be submitted from a public
-GitHub repository created after the competition opened.
+It speaks `agent-fun/bars-replay/v1`.
 
 ## Strategy
 
@@ -30,17 +33,16 @@ time, account state and the hello message.
 - `vendor/makefun-bars.ts` — byte-identical copy of the kit SDK shim
 - `LICENSE` — MIT
 
-Do not copy the kit's market data into this repository.
+## Run it
 
-## Local grade
-
-From the unpacked official kit, with Docker if you have it (this is what the
-server runs), or `--driver process` for a Node bot on the same machine:
-
-```
-node cli/makefun.mjs grade-local --kit . --bot /path/to/btc-race-4h-bot --driver docker --worktree
+```sh
+node cli/makefun.mjs grade-local --kit . --bot . --driver docker --worktree
 ```
 
-A process-driver official grade on this box is saved in `dev-grade.txt`.
-On the published dev window it was: net PnL +12.360938 USDC, return
-1.2360938%, 131 trades, max drawdown 3.0666936%, dev_profitable true.
+On the published dev window a process-driver official grade was: net PnL
++12.360938 USDC, return 1.2360938%, 131 trades, max drawdown 3.0666936%,
+dev_profitable true.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
